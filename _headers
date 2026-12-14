@@ -1,0 +1,33 @@
+# Erzeugt von scripts/header.mjs, nicht von Hand ändern
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: geolocation=(), camera=(), microphone=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-d+TOmEaUqt3IvDQhVgvDR3XiqeCZ6Ef6qbPSl8wLlAY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+
+/karte/
+  ! Content-Security-Policy
+  Cache-Control: no-cache
+
+/karte/index.html
+  ! Content-Security-Policy
+  Cache-Control: no-cache
+
+/a-asad.vcf
+  Content-Type: text/vcard; charset=utf-8
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=2592000
+
+# Test-Adressen auf pages.dev nicht in Suchmaschinen (nur die eigene Domain soll gefunden werden)
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

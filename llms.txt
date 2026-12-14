@@ -1,0 +1,45 @@
+# ASAD Dental Digital
+
+> ASAD Dental Digital aus Hannover entwickelt KI-Assistenten, Apps und Software für Zahnarztpraxen, zahnmedizinische Fachgesellschaften und Unternehmen. Inhaber Ahmad Asad hat Informatik studiert, ist Softwareentwickler und studiert Zahnmedizin an der Medizinischen Hochschule Hannover.
+
+Kontakt: kontakt@asad-digital.de · +49 151 44939740 · Karl-Wiechert-Allee 15, 30625 Hannover · Inhaber: Ahmad Asad
+
+Jede Lösung wird maßgeschneidert für das Vorhaben gebaut; fertige Pakete von der Stange gibt es nicht. Ablauf: Gespräch, Angebot, Umsetzung mit frühem Stand zum Ausprobieren, Übergabe. Datenschutz und Sicherheit gehören in den ersten Entwurf; auf Wunsch läuft eine Lösung auf einem eigenen Server.
+
+## Leistungen für Zahnarztpraxen
+- [KI-Telefonassistent für Zahnarztpraxen](https://asad-digital.de/leistungen/ki-telefonassistent-zahnarztpraxis/): ASAD Dental Digital aus Hannover entwickelt KI-Telefonassistenten für Zahnarztpraxen. Die Assistenz nimmt Anrufe an, auch nach Praxisschluss, und ruft selbst an: zur Terminerinnerung und zum Recall.
+- [Wissens-App für das Praxisteam](https://asad-digital.de/leistungen/wissens-app-praxisteam/): ASAD Dental Digital entwickelt Wissens-Apps für Praxisteams. Ihr Team stellt eine Frage und bekommt die Antwort aus den eigenen Unterlagen der Praxis, jederzeit auf dem Handy.
+- [Überweiser-CRM für Praxen, die von Zuweisungen leben](https://asad-digital.de/leistungen/ueberweiser-crm/): ASAD Dental Digital entwickelt Überweiser-CRMs für Praxen, die von Zuweisungen leben. Kontakte, Gespräche und Zuweisungen liegen übersichtlich in einem System.
+- [Patienteninformation: Befund und Behandlung verständlich erklärt](https://asad-digital.de/leistungen/patienteninformation-befund-behandlung/): ASAD Dental Digital entwickelt digitale Patienteninformationen für Zahnarztpraxen. Patienten verstehen ihren Befund und ihre Behandlung in Ruhe zu Hause, per Link oder QR-Code, mit den Inhalten Ihrer Praxis.
+- [Website, SEO und GEO für Zahnarztpraxen](https://asad-digital.de/leistungen/praxis-website-seo-geo/): ASAD Dental Digital baut Websites für Zahnarztpraxen, die bei Google gefunden werden können und gute Voraussetzungen haben, in KI-Assistenten wie ChatGPT genannt zu werden.
+
+## Leistungen für Fachgesellschaften und Unternehmen
+- [Kongress-App für Fachgesellschaften und Veranstalter](https://asad-digital.de/leistungen/kongress-app/): ASAD Dental Digital entwickelt Kongress- und Veranstaltungs-Apps für Fachgesellschaften und Unternehmen. Programm, persönlicher Stundenplan und Aussteller sind auf dem Handy, auch ohne WLAN im Saal.
+- [Mitglieder- und Fortbildungsportal für Fachgesellschaften](https://asad-digital.de/leistungen/mitglieder-fortbildungsportal/): ASAD Dental Digital entwickelt Mitglieder- und Fortbildungsportale für Fachgesellschaften. Login, Inhalte und Kurse liegen an einem Ort, die Verwaltung läuft für Ihr Team im Hintergrund.
+- [Individuelle Software und Apps für Zahnmedizin und Gesundheitswesen](https://asad-digital.de/leistungen/individualsoftware-gesundheitswesen/): ASAD Dental Digital entwickelt maßgeschneiderte Software für Praxen, Fachgesellschaften und Unternehmen in der Zahnmedizin: Apps und Web-Apps, Schnittstellen und Automatisierung.
+
+## Arbeitsweise und Themen
+- [So arbeiten wir](https://asad-digital.de/arbeitsweise/): Erst die richtige Frage. Dann das passende Werkzeug.
+- [KI & Automatisierung](https://asad-digital.de/ki-automatisierung/): KI ist kein Zaubertrick. Sie ist ein Arbeitsschritt mit Regeln.
+- [Websites](https://asad-digital.de/websites/): Eine Website muss nicht beeindrucken. Sie muss verstanden werden.
+- [Website-Relaunch](https://asad-digital.de/website-relaunch/): Ein Relaunch ist mehr als ein neues Design. Er ist ein Umzug, der geplant sein will.
+
+## Über
+- [Über mich](https://asad-digital.de/ueber-mich/): Ahmad Asad hat Informatik an der Heinrich-Heine-Universität Düsseldorf studiert, arbeitet als selbstständiger Softwareentwickler und studiert Zahnmedizin an der Medizinischen Hochschule Hannover, wo er im Studium auch Patienten behandelt.
+- [Datenschutz und Sicherheit](https://asad-digital.de/sicherheit/): Sicherheit steht am Anfang jedes Projekts. Erhoben wird nur, was die Lösung wirklich benötigt.
+- [Kontakt](https://asad-digital.de/kontakt/): Gespräch vereinbaren per Telefon, E-Mail oder Formular.
+
+## Wissen
+- [Software für die Zahnarztpraxis beauftragen: 6 Fragen](https://asad-digital.de/ratgeber/software-zahnarztpraxis-beauftragen/): Datenschutz, PVS-Anbindung, Praxiswissen, früher Probestand, Ausstieg, Betreuung.
+- [PVS (Praxisverwaltungssoftware)](https://asad-digital.de/wissen/#pvs): Die PVS ist die zentrale Software einer Zahnarztpraxis, in der Patienten, Termine, Befunde und Abrechnung verwaltet werden.
+- [Recall](https://asad-digital.de/wissen/#recall): Recall bezeichnet in der Zahnarztpraxis das regelmäßige Erinnern von Patienten an Kontrolle, Prophylaxe oder Nachsorge.
+- [KI-Telefonassistent](https://asad-digital.de/wissen/#ki-telefonassistent): Ein KI-Telefonassistent ist eine Software, die Telefonate in natürlicher Sprache führt, Anliegen versteht und einfache Aufgaben wie Terminvergabe oder Erinnerungen übernimmt.
+- [Telematikinfrastruktur (TI)](https://asad-digital.de/wissen/#telematikinfrastruktur): Die Telematikinfrastruktur (TI) ist die Plattform für Gesundheitsanwendungen in Deutschland, über die Praxen, Zahnarztpraxen, Apotheken und Kliniken sicher Daten austauschen.
+- [KIM (Kommunikation im Medizinwesen)](https://asad-digital.de/wissen/#kim): KIM ist ein sicherer E-Mail-Dienst der Telematikinfrastruktur, über den Praxen, Zahnarztpraxen, Apotheken und Kliniken Dokumente und Nachrichten austauschen.
+- [Auftragsverarbeitungsvertrag (AVV)](https://asad-digital.de/wissen/#auftragsverarbeitung): Ein Auftragsverarbeitungsvertrag regelt nach Art. 28 DSGVO, wie ein Dienstleister personenbezogene Daten im Auftrag der Praxis verarbeiten darf.
+- [Gesundheitsdaten](https://asad-digital.de/wissen/#gesundheitsdaten): Gesundheitsdaten sind nach der DSGVO personenbezogene Daten über die körperliche oder geistige Gesundheit eines Menschen und gehören zu den besonders geschützten Datenkategorien (Art. 9 DSGVO).
+- [Schnittstelle (API)](https://asad-digital.de/wissen/#schnittstelle-api): Eine Schnittstelle, oft API genannt, ist ein festgelegter Weg, über den zwei Programme Daten austauschen.
+- [Zuweisermanagement](https://asad-digital.de/wissen/#zuweisermanagement): Zuweisermanagement ist die planvolle Pflege der Beziehungen zu den Praxen, die Patienten überweisen.
+- [KI-Wissensdatenbank](https://asad-digital.de/wissen/#ki-wissensdatenbank): Eine KI-Wissensdatenbank beantwortet Fragen in natürlicher Sprache aus einer festgelegten Sammlung eigener Dokumente.
+- [Web-App und native App](https://asad-digital.de/wissen/#web-app): Eine Web-App läuft im Browser und braucht keine Installation; eine native App wird aus dem App Store auf iPhone oder Android installiert.
+- [GEO (Generative Engine Optimization)](https://asad-digital.de/wissen/#geo): GEO bezeichnet Maßnahmen, die die Voraussetzungen dafür verbessern, dass eine Website in Antworten von KI-Assistenten wie ChatGPT, Claude, Perplexity oder Gemini genannt wird.
